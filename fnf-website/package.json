@@ -1,0 +1,19 @@
+{
+  "name": "fnf-website",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FNF Holdings website with a built-in content management backend",
+  "type": "module",
+  "engines": {
+    "node": ">=22.13"
+  },
+  "scripts": {
+    "start": "node --disable-warning=ExperimentalWarning server/index.js",
+    "dev": "node --disable-warning=ExperimentalWarning --watch-path=server --watch-path=shared --watch-path=public server/index.js",
+    "create-admin": "node --disable-warning=ExperimentalWarning scripts/create-admin.js",
+    "test": "node --disable-warning=ExperimentalWarning --test test/*.test.js"
+  },
+  "dependencies": {
+    "nodemailer": "^7.0.13"
+  }
+}

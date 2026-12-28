@@ -1,0 +1,327 @@
+{
+  "site": {
+    "title": "FNF Holdings Limited | Business, Investment & Legacy",
+    "description": "Explore FNF Holdings Limited, its ten group concerns and investments, and the Legacy Country Club membership initiative.",
+    "favicon": "",
+    "shareImage": "/media/tower.jpg",
+    "sectionOrder": ["hero", "stats", "legacyFeature", "about", "leadership", "portfolio", "projects", "legacy", "faq", "contact"],
+    "maintenance": {
+      "enabled": false,
+      "title": "We'll be back shortly.",
+      "message": "The FNF Holdings website is being updated. Please check back soon."
+    }
+  },
+  "theme": {
+    "navy": "#081d38",
+    "navy2": "#12304b",
+    "gold": "#d4b36a",
+    "goldDark": "#8a6b31",
+    "ivory": "#f5efe2",
+    "paper": "#faf9f6",
+    "ink": "#13273a",
+    "muted": "#637080",
+    "footer": "#06162b"
+  },
+  "header": {
+    "logo": "/media/fnf.webp",
+    "logoAlt": "FNF Holdings logo",
+    "toplineShow": true,
+    "toplineText": "FNF Holdings Limited · Bangladesh",
+    "toplineLinkLabel": "Corporate enquiries ↗",
+    "toplineLinkHref": "#contact",
+    "toplineLinkInquiry": "Corporate enquiry",
+    "navItems": [
+      { "label": "Home", "href": "#home" },
+      { "label": "About", "href": "#about" },
+      { "label": "Our Group", "href": "#group" },
+      { "label": "Projects", "href": "#projects" },
+      { "label": "Contact", "href": "#contact" }
+    ],
+    "ctaShow": true,
+    "ctaLabel": "Legacy Country Club ↗",
+    "ctaHref": "#legacy"
+  },
+  "hero": {
+    "show": true,
+    "eyebrow": "FNF Holdings Limited",
+    "title": "Building businesses.\n*Creating legacy.*",
+    "text": "A diversified holding company connecting enterprise, investment and community across a growing portfolio of business concerns in Bangladesh.",
+    "buttons": [
+      { "label": "Explore our group ↗", "href": "#group", "style": "gold", "inquiry": "" },
+      { "label": "Discover Legacy Country Club", "href": "#legacy", "style": "light", "inquiry": "" }
+    ],
+    "image": "/media/tower.jpg",
+    "imageAlt": "Conceptual architectural rendering of proposed twin towers",
+    "caption": "Proposed Twin Tower Development · architectural concept"
+  },
+  "stats": {
+    "show": true,
+    "items": [
+      { "value": "10", "label": "Group concerns & investments" },
+      { "value": "LCC", "label": "Flagship membership community" }
+    ]
+  },
+  "legacyFeature": {
+    "show": true,
+    "logo": "/media/lcc.webp",
+    "logoAlt": "Legacy Country Club emblem concept",
+    "eyebrow": "Legacy Country Club",
+    "title": "Many generations.\n*One community.*",
+    "text": "A distinctive membership community for our investors, business associates, well-wishers, friends and families, with a planned residential, hospitality and wellness experience.",
+    "buttons": [
+      { "label": "Explore membership ↗", "href": "#legacy", "style": "gold", "inquiry": "" },
+      { "label": "View member suite", "href": "#suite", "style": "light", "inquiry": "" }
+    ],
+    "image": "/media/bedroom.webp",
+    "imageAlt": "Proposed premium member suite bedroom",
+    "captionStrong": "300–320 sq ft",
+    "caption": "Proposed exclusive member suite · concept illustration"
+  },
+  "about": {
+    "show": true,
+    "eyebrow": "About FNF Holdings",
+    "title": "One group.\nA diversified vision.",
+    "intro": "FNF Holdings Limited is the parent company and investment platform for a portfolio of ten group concerns and business initiatives.",
+    "paragraphs": [
+      "From marketing, food and hospitality to agriculture, technology, construction, security and business development, our goal is to connect capabilities across sectors and support sustainable enterprise growth.",
+      "Our approach prioritises accountable management, meaningful partnerships and long-term value for the communities and businesses we serve."
+    ],
+    "values": [
+      { "title": "Responsible growth", "text": "Develop businesses with a long-term outlook and disciplined management." },
+      { "title": "Strategic collaboration", "text": "Connect complementary expertise across group concerns and partners." },
+      { "title": "Community & legacy", "text": "Build enduring relationships through enterprise and membership initiatives." }
+    ]
+  },
+  "leadership": {
+    "show": false,
+    "eyebrow": "Leadership",
+    "title": "Founder *members*.",
+    "text": "",
+    "members": []
+  },
+  "portfolio": {
+    "show": true,
+    "eyebrow": "Group concerns & investments",
+    "title": "Our business portfolio.",
+    "text": "Explore all ten group concerns. Each profile includes the business overview, website and official contact information where available.",
+    "groups": ["Marketing & events", "Food & hospitality", "Agriculture", "Technology", "Construction", "Corporate & services", "Other"],
+    "companies": [
+      {
+        "visible": true, "id": "oval", "name": "Oval AD", "group": "Marketing & events", "sector": "Advertising & events",
+        "description": "Creative communication, event production, brand activation and digital marketing.",
+        "detail": "A creative agency delivering event planning, management, brand communications, campaign execution and design services for corporate clients.",
+        "services": ["Event planning & production", "Brand activations & creative communications", "Digital marketing & design"],
+        "logo": "/media/oval.png", "wordmark": "Oval AD", "website": "https://ovalad.net/", "relatedWebsite": "",
+        "address": "1st Floor, Ga-3/B Eidgah Masjid Road, Shahjadpur, Gulshan-2, Dhaka-1212, Bangladesh",
+        "email": "ceo@ovalad.net", "phone": "", "hotline": "+880 1766-200400",
+        "note": "Public contact details from Oval AD’s official website. Confirm the current corporate and logistics office addresses before launch."
+      },
+      {
+        "visible": true, "id": "tiffin", "name": "Tiffin", "group": "Food & hospitality", "sector": "Food & hospitality",
+        "description": "Homemade-style meals, food delivery and a central-kitchen-supported outlet network.",
+        "detail": "Tiffin focuses on accessible, wholesome food and hospitality through its food preparation, outlet and delivery operations.",
+        "services": ["Prepared meals & food delivery", "Outlet operations", "Central kitchen"],
+        "logo": "/media/tiffin.webp", "wordmark": "Tiffin", "website": "https://tiffinbd.com/", "relatedWebsite": "",
+        "address": "Published branches: 67/1 Zigatola Main Road, Dhaka-1209; Plot 189, Block B, Bashundhara, Dhaka, Bangladesh",
+        "email": "tiffin6060@gmail.com", "phone": "01321445555", "hotline": "09647606070",
+        "note": "Branch and public contact information is taken from tiffinbd.com; confirm current corporate office separately."
+      },
+      {
+        "visible": true, "id": "tgv", "name": "Trishal Green Valley", "group": "Agriculture", "sector": "Agriculture & agro-tourism",
+        "description": "An integrated commercial farming initiative spanning livestock, fisheries, orchards and planned agro-tourism.",
+        "detail": "Based in Trishal, Mymensingh, the project brings multiple agricultural activities together with a planned nature-based visitor experience.",
+        "services": ["Fisheries & livestock", "Poultry, orchards & agriculture", "Planned agro-tourism"],
+        "logo": "https://www.trishalgreenvalley.com/_next/image?q=75&url=%2Fbrand%2Flogo-full-dark%402x.png&w=3840",
+        "wordmark": "Trishal Green Valley", "website": "https://www.trishalgreenvalley.com/", "relatedWebsite": "",
+        "address": "Trishal, Mymensingh, Bangladesh (project location)",
+        "email": "trishalgreenvalley@gmail.com", "phone": "", "hotline": "+880 9647-606070",
+        "note": "Official website and published project contact information. Project features are at different development stages; review project documents for investment information."
+      },
+      {
+        "visible": true, "id": "alpha", "name": "Alpha System", "group": "Technology", "sector": "Technology & systems",
+        "description": "Group technology and systems initiative. Full service portfolio is pending confirmation.",
+        "detail": "Alpha System is listed as a group concern. Official activity scope, operating status, products and service descriptions will be added once approved.",
+        "services": [], "logo": "", "wordmark": "ALPHA SYSTEM", "website": "", "relatedWebsite": "",
+        "address": "", "email": "", "phone": "", "hotline": "",
+        "note": "Draft category; replace with approved company profile, logo, independent website and contact details."
+      },
+      {
+        "visible": true, "id": "maak", "name": "MAAK Construction Limited", "group": "Construction", "sector": "Construction & real estate",
+        "description": "Construction, real estate development and proposed mixed-use projects.",
+        "detail": "MAAK Construction focuses on development and construction, with concepts for residential, commercial and large-scale mixed-use projects.",
+        "services": ["Construction & development", "Residential and commercial projects", "Mixed-use project concepts"],
+        "logo": "/media/maak.png", "wordmark": "MAAK Construction Limited", "website": "https://maakconstructions.com/", "relatedWebsite": "",
+        "address": "Plot-189, Block-B, Main Avenue, Bashundhara R.A., Dhaka-1229, Bangladesh",
+        "email": "info@maakconstructions.com", "phone": "", "hotline": "09647 606070",
+        "note": "MAAK is the spelling on the published official site and supplied logo; confirm the registered legal spelling. A proposed project is not a completed or approved development."
+      },
+      {
+        "visible": true, "id": "fnfcorp", "name": "FNF Corporation", "group": "Corporate & services", "sector": "Corporate & project coordination",
+        "description": "A group concern supporting business and project activities.",
+        "detail": "FNF Corporation is part of the group business portfolio. Its final registered scope, independent website and contact information will be supplied by management.",
+        "services": [], "logo": "/media/fnfcorp.png", "wordmark": "FNF Corporation", "website": "", "relatedWebsite": "",
+        "address": "", "email": "", "phone": "", "hotline": "",
+        "note": "The existing brand artwork reads F&F Corporation. Confirm the preferred trade name; fnfcorporation.com is reserved for the parent-group website in this brief, not a separate concern URL."
+      },
+      {
+        "visible": true, "id": "vss", "name": "VSS Security Company", "group": "Corporate & services", "sector": "Security services",
+        "description": "A group concern in security services; detailed offerings and licences are pending confirmation.",
+        "detail": "VSS Security Company is included in the FNF group. Its service scope, approved credentials, coverage and official contact information will be confirmed before publication.",
+        "services": [], "logo": "", "wordmark": "VSS SECURITY", "website": "", "relatedWebsite": "",
+        "address": "", "email": "", "phone": "", "hotline": "",
+        "note": "Official logo, legal name, service scope, contact information and website remain to be confirmed."
+      },
+      {
+        "visible": true, "id": "dhakaexpo", "name": "Dhaka Expo", "group": "Marketing & events", "sector": "Exhibitions & events",
+        "description": "An exhibitions and events initiative connecting organisations and audiences.",
+        "detail": "Dhaka Expo is included in the group portfolio with a focus on exhibition and event initiatives. Current services, event portfolio and operating status will be confirmed by management.",
+        "services": [], "logo": "", "wordmark": "DHAKA EXPO", "website": "", "relatedWebsite": "",
+        "address": "", "email": "", "phone": "", "hotline": "",
+        "note": "Replace this temporary wordmark and draft description with approved brand assets, current services and website."
+      },
+      {
+        "visible": true, "id": "slicex", "name": "SliceX", "group": "Food & hospitality", "sector": "Food technology & automated retail",
+        "description": "An automated food-retail concept combining pizza kiosks with Tiffin-supported operations.",
+        "detail": "SliceX is a food automation initiative focusing on smart pizza vending, digital payments and central-kitchen-supported operations. The concept aims to make convenient food retail more accessible.",
+        "services": ["Pizza vending technology", "Digital ordering & payment", "Central kitchen-supported model"],
+        "logo": "/media/slicex.png", "wordmark": "SliceX", "website": "", "relatedWebsite": "https://tiffinbd.com/",
+        "address": "", "email": "coordinator@tiffinbd.com", "phone": "01321445555", "hotline": "",
+        "note": "Project contact from the supplied SliceX CityBank deck. The related Tiffin website is listed in that deck; an independent SliceX website and hotline have not been confirmed."
+      },
+      {
+        "visible": true, "id": "roudy", "name": "Roudy", "group": "Other", "sector": "Group venture",
+        "description": "A group concern with its approved brand and business profile to be added.",
+        "detail": "Roudy is part of FNF Holdings’ portfolio. Business sector, services, operating status, branding and official contact details are awaiting management confirmation.",
+        "services": [], "logo": "", "wordmark": "ROUDY", "website": "", "relatedWebsite": "",
+        "address": "", "email": "", "phone": "", "hotline": "",
+        "note": "Draft spelling and category. Confirm the official brand name, sector, logo, website and contact details."
+      }
+    ],
+    "labels": {
+      "all": "All concerns",
+      "search": "Search companies…",
+      "count": "{shown} of {total} group concerns",
+      "cardMeta": "FNF group concern / investment",
+      "profileButton": "View profile ↗",
+      "websiteButton": "Visit website ↗",
+      "websitePending": "Website link pending",
+      "logoPending": "Logo pending approval",
+      "notConfirmed": "To be confirmed",
+      "noResults": "No company matches your search. Try a different keyword or sector.",
+      "profileHeading": "Group concern profile",
+      "overview": "Business overview",
+      "profileEnquiry": "Prepare an enquiry",
+      "profileWebsite": "Visit official website ↗"
+    }
+  },
+  "projects": {
+    "show": true,
+    "eyebrow": "Flagship developments",
+    "title": "Ideas taking shape.",
+    "text": "Selected business and development concepts across the group. Development information is indicative and subject to final approvals and execution.",
+    "items": [
+      {
+        "title": "Twin Tower Development", "sector": "Mixed-use development · proposed",
+        "text": "A planned mixed-use destination with residential facilities, hospitality, member experiences and complementary lifestyle services.",
+        "image": "/media/tower.jpg", "imageAlt": "Proposed twin tower architecture", "fit": "cover", "caption": "Conceptual development",
+        "linkLabel": "Discover the Legacy experience ↗", "linkHref": "#legacy"
+      },
+      {
+        "title": "SliceX Food Automation", "sector": "Automated retail & technology",
+        "text": "A smart food-retail initiative combining automated pizza vending, cashless ordering and central-kitchen operations.",
+        "image": "/media/kiosk.jpg", "imageAlt": "SliceX pizza vending kiosk concept", "fit": "contain", "caption": "Food-tech initiative",
+        "linkLabel": "Explore SliceX ↗", "linkHref": "profile:slicex"
+      }
+    ]
+  },
+  "legacy": {
+    "show": true,
+    "eyebrow": "Legacy Country Club",
+    "title": "A community beyond\nbusiness.",
+    "text": "A premium, welcoming membership initiative bringing generations together through planned leisure, hospitality, wellness and meaningful connections.",
+    "experiences": [
+      { "title": "Residential living", "text": "Proposed member accommodation and private suite facilities." },
+      { "title": "Hotel & resort", "text": "Planned hotel-style hospitality and leisure services." },
+      { "title": "Healthcare & wellness", "text": "Proposed health and wellbeing services, subject to arrangements." },
+      { "title": "Business networking", "text": "A space for investors, members and business relationships." },
+      { "title": "Dining & lifestyle", "text": "Planned dining, hospitality and lifestyle experiences." },
+      { "title": "Family & recreation", "text": "Intergenerational community and family-friendly experiences." }
+    ],
+    "suiteShow": true,
+    "suiteEyebrow": "Proposed exclusive member suite",
+    "suiteTitle": "Your own space of luxury.",
+    "suiteArea": "300–320 sq ft",
+    "suiteCards": [
+      { "image": "/media/bedroom.webp", "imageAlt": "Five-star-inspired bedroom with queen bed and walnut storage", "title": "Premium bedroom", "text": "Queen bed, quality bedding, integrated storage and layered ambient lighting.", "galleryTitle": "Premium bedroom · 300–320 sq ft member suite" },
+      { "image": "/media/sitting.webp", "imageAlt": "Compact sitting lounge with sofa, table, TV and partial divider", "title": "Private sitting lounge", "text": "Compact two-seater sofa, coffee table, entertainment and refreshments area.", "galleryTitle": "Private sitting lounge · 300–320 sq ft member suite" },
+      { "image": "/media/bathroom.webp", "imageAlt": "Compact luxury bathroom with rain shower and vanity", "title": "Luxury bathroom", "text": "Walk-in rain shower, premium fittings, vanity and backlit mirror.", "galleryTitle": "Luxury bathroom · 300–320 sq ft member suite" }
+    ],
+    "suiteNote": "Concept illustrations. Proposed 300–320 sq ft describes the complete suite, not each individual room. Final layouts, specifications, availability and member access are subject to architectural approval and membership terms.",
+    "ctaShow": true,
+    "ctaTitle": "Be part of Legacy.",
+    "ctaText": "Register your interest in membership and receive information once membership terms are finalised.",
+    "ctaLabel": "Membership enquiry ↗",
+    "ctaHref": "#contact",
+    "ctaInquiry": "Legacy Country Club membership"
+  },
+  "faq": {
+    "show": true,
+    "eyebrow": "Membership information",
+    "title": "Frequently asked questions.",
+    "items": [
+      { "question": "Who is Legacy Country Club designed for?", "answer": "FNF Holdings members, business investors, well-wishers, friends and family, as well as prospective members subject to the club's eligibility and approval process." },
+      { "question": "What facilities are planned?", "answer": "The proposed experience includes residential accommodation, hotel and resort-style hospitality, healthcare and wellness, business networking, dining and recreation. Final facilities are subject to development and membership terms." },
+      { "question": "What does the 300–320 sq ft member suite include?", "answer": "The concept combines a premium bedroom, compact sitting area and private washroom in a single suite. The images illustrate a design direction rather than an approved final floor plan." },
+      { "question": "How do I apply for membership?", "answer": "Use the membership enquiry option to prepare your enquiry. Pricing, eligibility, tenure, allocation and availability will be communicated once approved." },
+      { "question": "Does membership include equity or investment returns?", "answer": "Membership is presented as a club and lifestyle arrangement. No share ownership, investment return or property ownership is implied unless expressly established in separate approved legal documents." }
+    ]
+  },
+  "contact": {
+    "show": true,
+    "eyebrow": "Contact the group",
+    "title": "Let's connect.",
+    "text": "For business partnerships, group information, corporate matters or Legacy Country Club membership, choose the subject of your enquiry.",
+    "address": "",
+    "email": "",
+    "phone": "",
+    "hotline": "",
+    "domain": "fnfcorporation.com",
+    "note": "Corporate contact details are pending confirmation. Available official business contacts are listed in the group profiles.",
+    "formEnabled": true,
+    "formTitle": "Send an enquiry",
+    "enquiryTypes": ["Corporate enquiry", "Legacy Country Club membership", "Business partnership", "Company profile enquiry", "Career enquiry"],
+    "extraCompanyOptions": ["Legacy Country Club"],
+    "submitLabel": "Send enquiry ↗",
+    "formNote": "Your details are used only to respond to this enquiry.",
+    "consentText": "I agree that FNF Holdings Limited may store my details to respond to this enquiry.",
+    "successMessage": "Thank you. Your enquiry has been received and our team will get back to you.",
+    "disabledText": "Online enquiries are currently unavailable. Please use the contact details listed here."
+  },
+  "footer": {
+    "logo": "/media/fnf.webp",
+    "text": "FNF Holdings Limited · A diversified corporate group connecting business, investment and community.",
+    "columns": [
+      {
+        "title": "Explore",
+        "links": [
+          { "label": "About the group", "href": "#about", "inquiry": "" },
+          { "label": "Our businesses", "href": "#group", "inquiry": "" },
+          { "label": "Flagship projects", "href": "#projects", "inquiry": "" },
+          { "label": "Legacy Country Club", "href": "#legacy", "inquiry": "" }
+        ]
+      },
+      {
+        "title": "Get in touch",
+        "links": [
+          { "label": "Corporate enquiries", "href": "#contact", "inquiry": "" },
+          { "label": "Membership enquiries", "href": "#contact", "inquiry": "Legacy Country Club membership" },
+          { "label": "Careers", "href": "#contact", "inquiry": "Career enquiry" },
+          { "label": "fnfcorporation.com", "href": "", "inquiry": "" }
+        ]
+      }
+    ],
+    "copyright": "FNF Holdings Limited",
+    "bottomNote": "Concept images & proposed facilities are illustrative.",
+    "backToTop": "Back to top ↑"
+  }
+}

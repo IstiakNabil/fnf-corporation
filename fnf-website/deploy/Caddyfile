@@ -1,0 +1,18 @@
+# The FNF part of /etc/caddy/Caddyfile. Replace the existing fnfcorporation.com block
+# (the one with `root * /var/www/fnf/current` and `file_server`) with this.
+fnfcorporation.com, www.fnfcorporation.com {
+	# Image uploads are limited to 10 MB by the app.
+	request_body {
+		max_size 12MB
+	}
+
+	# The Node app (fnf.service). Caddy passes the visitor's real IP in X-Forwarded-For.
+	reverse_proxy 127.0.0.1:3100
+
+	# If the app isn't running (e.g. before the first deploy), serve the files of the
+	# current release instead, so the old static site keeps working.
+	handle_errors {
+		root * /var/www/fnf/current
+		file_server
+	}
+}

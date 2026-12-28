@@ -1,0 +1,28 @@
+# /etc/systemd/system/fnf.service
+[Unit]
+Description=FNF Holdings website
+After=network.target
+
+[Service]
+Type=simple
+User=fnf
+Group=fnf
+WorkingDirectory=/var/www/fnf/current
+Environment=NODE_ENV=production
+Environment=HOST=127.0.0.1
+Environment=PORT=3100
+Environment=DATA_DIR=/var/www/fnf/data
+Environment=TRUST_PROXY=1
+ExecStart=/opt/node24/bin/node --disable-warning=ExperimentalWarning server/index.js
+Restart=always
+RestartSec=2
+
+# Hardening: the app can only write to its data folder.
+NoNewPrivileges=true
+ProtectSystem=strict
+ProtectHome=true
+PrivateTmp=true
+ReadWritePaths=/var/www/fnf/data
+
+[Install]
+WantedBy=multi-user.target
